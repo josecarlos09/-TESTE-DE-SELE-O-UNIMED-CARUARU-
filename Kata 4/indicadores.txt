@@ -1,0 +1,31 @@
+╔══════════════════════════════════════════════════════╗
+║              INDICADORES CONSOLIDADOS                ║
+╚══════════════════════════════════════════════════════╝
+
+── 1. Pedidos por Status ─────────────────────────────
+  confirmado           : 11
+  entregue             : 4
+  cancelado            : 3
+  TOTAL                : 18
+
+── 2. Ticket Médio por Estado ───────────────────────
+  BA  →  ticket médio: R$   2500.00  (total: R$ 5,000.00 | pedidos: 2)
+  MG  →  ticket médio: R$    620.00  (total: R$ 620.00 | pedidos: 1)
+  PR  →  ticket médio: R$   1902.50  (total: R$ 3,805.00 | pedidos: 2)
+  RJ  →  ticket médio: R$    545.13  (total: R$ 1,635.40 | pedidos: 3)
+  RS  →  ticket médio: R$    480.00  (total: R$ 960.00 | pedidos: 2)
+  SP  →  ticket médio: R$    896.05  (total: R$ 7,168.40 | pedidos: 8)
+
+── 3. Pontualidade das Entregas ─────────────────────
+  No prazo / antecipados : 7  (58.3%)
+  Atrasados              : 5  (41.7%)
+  Sem data de entrega    : 6
+
+── 4. Top 3 Cidades por Volume de Pedidos ──────────
+  São Paulo            : 8 pedidos
+  Rio de Janeiro       : 3 pedidos
+  Curitiba             : 2 pedidos
+
+── 5. Média de Atraso (pedidos atrasados) ───────────
+  Média de atraso : 3.2 dias
+

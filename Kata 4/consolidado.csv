@@ -1,0 +1,19 @@
+id_pedido,nome_cliente,cidade_normalizada,estado,valor_total,status_pedido,data_pedido,data_prevista_entrega,data_realizada_entrega,atraso_dias,status_entrega
+P001,Ana Lima,São Paulo,SP,1250.00,confirmado,2024-01-05,2024-01-12,2024-01-11,-1,entregue
+P002,Bruno Costa,São Paulo,SP,2300.50,confirmado,2024-01-06,2024-01-14,2024-01-18,4,entregue
+P003,Carla Souza,Rio de Janeiro,RJ,89.90,cancelado,2024-01-07,2024-01-15,,,cancelado
+P004,Ana Lima,São Paulo,SP,450.00,confirmado,2024-01-08,2024-01-15,2024-01-15,0,entregue
+P005,Diego Melo,Curitiba,PR,3750.00,confirmado,2024-01-09,2024-01-18,2024-01-17,-1,entregue
+P006,Bruno Costa,São Paulo,SP,199.90,entregue,2024-01-10,2024-01-17,2024-01-16,-1,entregue
+P007,Elisa Ramos,Belo Horizonte,MG,620.00,confirmado,2024-01-11,2024-01-19,,,em_transito
+P008,Fábio Nunes,Salvador,BA,1800.00,confirmado,2024-01-12,2024-01-20,2024-01-25,5,entregue
+P009,Carla Souza,Rio de Janeiro,RJ,95.50,cancelado,2024-01-13,2024-01-20,,,cancelado
+P010,Gabriela Teixeira,Porto Alegre,RS,310.00,entregue,2024-01-14,2024-01-21,2024-01-21,0,entregue
+P011,Ana Lima,São Paulo,SP,780.00,confirmado,2024-01-15,2024-01-22,2024-01-24,2,entregue
+P012,Henrique Dias,São Paulo,SP,2100.00,confirmado,2024-01-16,2024-01-25,2024-01-23,-2,entregue
+P013,Diego Melo,Curitiba,PR,55.00,entregue,2024-01-17,2024-01-26,2024-01-26,0,entregue
+P016,Isabela Fernandes,Rio de Janeiro,RJ,1450.00,confirmado,2024-01-20,2024-01-28,,,em_transito
+P017,Jonas Almeida,Porto Alegre,RS,650.00,confirmado,2024-01-21,2024-01-29,2024-01-30,1,entregue
+P018,Bruno Costa,São Paulo,SP,88.00,cancelado,2024-01-22,,,,
+P019,Fábio Nunes,Salvador,BA,3200.00,confirmado,2024-01-23,2024-02-01,2024-02-05,4,entregue
+P020,Ana Lima,São Paulo,SP,0.00,entregue,2024-01-24,,,,

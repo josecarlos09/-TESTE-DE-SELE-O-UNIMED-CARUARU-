@@ -1,0 +1,11 @@
+id_cliente,nome,cidade,estado,data_cadastro
+C001,Ana Lima,São Paulo,SP,2023-03-15
+C002,Bruno Costa,SAO PAULO,SP,2022-11-20
+C003,Carla Souza,rio de janeiro,RJ,2023-07-01
+C004,Diego Melo,CURITIBA,PR,2021-05-10
+C005,Elisa Ramos,Belo Horizonte,MG,2023-09-22
+C006,Fábio Nunes,salvador,BA,2022-01-30
+C007,Gabriela Teixeira,Porto Alegre,RS,2023-12-05
+C008,Henrique Dias,são paulo,SP,2020-08-18
+C009,Isabela Fernandes,Rio De Janeiro,RJ,2024-01-02
+C010,Jonas Almeida,PORTO ALEGRE,RS,2023-06-14
