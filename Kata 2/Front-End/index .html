@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel de Tarefas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Barra de carregamento — exibida durante requisições à API -->
+  <div class="loading-bar" id="loading-bar" hidden></div>
+
+  <div class="app">
+
+    <!-- Cabeçalho -->
+    <header class="app__header">
+      <div class="app__header-top">
+        <div class="app__logo">
+          <span class="app__logo-icon"></span>
+          <h1 class="app__title">Lista de Tarefas</h1>
+        </div>
+        <div class="app__summary">
+          <span class="summary__item" id="summary-pending">0 pendentes</span>
+          <span class="summary__divider">·</span>
+          <span class="summary__item summary__item--done" id="summary-done">0 concluídas</span>
+        </div>
+      </div>
+
+      <!-- Formulário de criação -->
+      <form class="task-form" id="task-form" novalidate>
+        <input
+          class="task-form__input"
+          type="text"
+          id="task-input"
+          placeholder="Nova tarefa..."
+          maxlength="120"
+          autocomplete="off"
+        />
+        <button class="task-form__btn" type="submit" aria-label="Adicionar tarefa">
+          <span class="task-form__btn-icon">+</span>
+          <span class="task-form__btn-label">Adicionar</span>
+        </button>
+      </form>
+
+      <p class="task-form__error" id="form-error" aria-live="polite"></p>
+    </header>
+
+    <!-- Filtros -->
+    <nav class="filters" aria-label="Filtrar tarefas">
+      <button class="filters__btn filters__btn--active" data-filter="all">Todas</button>
+      <button class="filters__btn" data-filter="pending">Pendentes</button>
+      <button class="filters__btn" data-filter="done">Concluídas</button>
+    </nav>
+
+    <!-- Lista de tarefas -->
+    <main class="task-list-wrapper">
+      <ul class="task-list" id="task-list" aria-label="Lista de tarefas"></ul>
+
+      <!-- Estado vazio -->
+      <div class="empty-state" id="empty-state" hidden>
+        <span class="empty-state__icon">◎</span>
+        <p class="empty-state__msg" id="empty-msg">Nenhuma tarefa por aqui.</p>
+      </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="app__footer">
+      <button class="footer__clear-btn" id="clear-done-btn" type="button">
+        Limpar concluídas
+      </button>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
